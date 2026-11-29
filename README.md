@@ -7,6 +7,8 @@ PyTorch implementation of **FishViT**, built on a `vit_b_16` backbone adapted to
 - **Biometry & Gallery Splits:** **>90% Rank-1** on single-image gallery and biometry split evaluations
 - **Open-Set & Interpretability:** Evaluated unknown fish using **ROC, DIR, FAR, and FRR**, with saliency maps confirming focus on fish morphology rather than background
 
+- Read the full paper here: (to be updated)
+
 ## Expected Dataset Folder Layout
 <img width="157" height="128" alt="image" src="https://github.com/user-attachments/assets/83958e1e-7f5b-4eed-ae2a-fba53703fe34" />
 
@@ -21,4 +23,9 @@ python train.py \
   --save-dir outputs/fishvit
 
 ## Weights & Data
-Large image datasets and `.pth` checkpoints are not committed directly to Git; attach trained weights via GitHub Releases or an external archive if sharing.
+Access the saved weights and subset of the data in this repository: (to be uploaded)
+
+## Credits
+Abdul Hawil Abas, Alain Vergnet, Franck Morell, Antoine Aguado, Damien Crestel, David Mckenzie, Alexandra Pizzagalli, Simon Pouil, Mathieu Besson, François Allal, Marc Vandeputte.
+
+part of the SEPIAA project, funded by FRANCE2030 and BPI, data supported from the FISHNESS project and the developments were done at _La plateforme expérimentale marine de Palavas_ (PEMP), UMR MARBEC, Palavas-les-Flots, France.
