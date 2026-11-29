@@ -8,13 +8,9 @@ PyTorch implementation of **FishViT**, built on a `vit_b_16` backbone adapted to
 - **Open-Set & Interpretability:** Evaluated unknown fish using **ROC, DIR, FAR, and FRR**, with saliency maps confirming focus on fish morphology rather than background
 
 ## Expected Dataset Folder Layout
-data/
-├── train/
-│   ├── fish_001/
-│   │   └── img_01.jpg
-│   └── fish_002/
-└── val/
-    └── fish_101/
+<img width="157" height="128" alt="image" src="https://github.com/user-attachments/assets/83958e1e-7f5b-4eed-ae2a-fba53703fe34" />
+
+
 
 ## Quick Start
 pip install -r requirements.txt
