@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.ckpt
+*.onnx
+data/
+outputs/
+.venv/
+.DS_Store
